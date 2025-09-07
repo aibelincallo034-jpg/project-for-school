@@ -1,0 +1,485 @@
+<title>Tourist Spots In South Korea</title>
+         <link rel="stylesheet" type="text/css"href="attractions.css">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+  <style>
+
+*{
+	margin: 0;
+	padding: 2px;
+	box-sizing: border-box;
+}
+
+body{
+	background: url(banner/bg3.png);
+	background-size: cover;
+	background-attachment: center;
+	background-position: center;
+	height: 10px;
+	background-repeat: no repeat;
+}
+
+    body{
+	background: url(banner/bg3.png);
+	background-size: cover;
+	background-attachment: center;
+	background-position: center;
+	height: 10px;
+	background-repeat: no repeat;
+}
+
+    body{
+	background: url(banner/bg3.png);
+	background-size: cover;
+	background-attachment: center;
+	background-position: center;
+	height: 10px;
+	background-repeat: no repeat;
+}
+
+    .navbar{
+  
+	display: flex;
+	align-items: center;
+	justify-content: absolute;
+	height: 80px;
+	width: 100%;
+	position: sticky;
+	top: 0;
+	background: transparent;
+	box-shadow: 0 5px 15px;
+	backdrop-filter: blur 15px;
+	z-index: 999;
+}
+.navbar-container{
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	width: 100%
+	padding: 0 2rem;
+	max-width: 1600px;
+}
+.navbar-logo{
+	font-size: 3rem;
+	font-weight: 600;
+	color: #ff0066;
+	text-decoration: none;
+	cursor: pointer;
+	position: left;
+}
+.navbar-container .navbar-menu{
+	display: flex;
+	text-align: center;
+	gap: 1.5rem;
+	list-style: none;
+}
+.navbar-container .navbar-menu li a{
+	text-decoration: none;
+	color: black;
+	font-size: 1.3rem;
+	font-weight: 500;
+	padding: 3px 20px;
+	border-radius: 20px;
+	border: 2px solid transparent;
+	transition: all o.7s ease;
+	white-space: nowrap;
+}
+.navbar-container .navbar-menu li a:hover{
+	color: #162530;
+	background: light green;
+	border: 2px solid #ff99cc;
+}
+    h2 {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: transparent;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+      transition: transform 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+    }
+    .img-box {
+      width: 100%;
+      height: 200px;
+      overflow: hidden;
+    }
+    .img-box img {
+      width: 100%;
+      height: 120%;
+      object-fit: cover;
+      display: block;
+      transition: transform 1.5s ease;
+      margin-top: 15;
+    }
+    .card:hover .img-box img {
+      transform: scale(1.05);
+    }
+    .content {
+      padding: 8px;
+    }
+    .card h3 {
+      margin: 0 0 10px;
+      font-size: 14px;
+      color: #333;
+    }
+    .card p {
+      margin: 0 0 5px;
+      font-size: 12px;
+      color: #555;
+    }
+    .stars {
+      color: #f4c150;
+      margin-bottom: 10px;
+    }
+    .reviewer {
+      display: flex;
+      align-items: center;
+      margin-top: 10px;
+      font-size: 13px;
+      color: #666;
+    }
+    .reviewer img {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      margin-right: 8px;
+    }
+    .more {
+      display: none;
+    }
+    .read-btn {
+      background: #f4c150;
+      border: none;
+      padding: 3px 7px;
+      margin-top: 5px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 12px;
+    }
+    .footer{
+  	background-color: #ffccff;
+  	color: black;
+  	padding: 3px 15px;
+  	text-align: center;
+	Margin-top: 40px;
+}
+  
+.footer-container{
+  	display: flex;
+  	flex-direction: column;
+  	align-items: center;
+  	gap: 7px;
+	padding: 5px;
+
+}
+  </style>
+
+
+	<nav class="navbar">
+		<div class="navbar-container">
+			<a href="Ives.html" class="navbar-logo"></a>
+			<ul class="navbar-menu">
+				<li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        	<li><a href="attractions.html" class="active-link">Attractions</a></li>
+				<li><a href="gallery.html">Gallery</a></li>
+				<li><a href="reviews.html">Reviews</a></li>
+				<li><a href="contact.html">Contact Us</a></li>
+			</ul>
+		</div>
+	</nav>
+
+ 
+
+  <div class="grid">
+  
+    <div class="card">
+      <div class="img-box">
+        <img src="image1.jpg" alt="Gyeongbokgung Palace">
+      </div>
+      <div class="content">
+        <h3>🏯 Gyeongbokgung Palace</h3>
+        <div class="stars">⭐⭐⭐⭐⭐</div>
+        <p>
+          "A must-see in Seoul! Very rich in history and culture.
+          <span class="more"> The palace grounds are huge and the changing of the guards is a must-watch. Perfect spot for photos in traditional hanbok attire."</span>
+        </p>
+        <button class="read-btn">Read More</button>
+        <div class="reviewer">
+          <img src="https://i.pravatar.cc/30?img=1" alt="Reviewer">
+          <span>Maria · Philippines</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="img-box">
+        <img src="image10.jpg" alt="N Seoul Tower">
+      </div>
+      <div class="content">
+        <h3>🗼 N Seoul Tower</h3>
+        <div class="stars">⭐⭐⭐⭐</div>
+        <p>
+          "Beautiful panoramic view of the city. Perfect at night!
+          <span class="more"> The cable car ride going up is fun, and the love locks wall is so romantic.</span>
+        </p>
+        <button class="read-btn">Read More</button>
+        <div class="reviewer">
+          <img src="https://i.pravatar.cc/30?img=2" alt="Reviewer">
+          <span>Kenji · Japan</span>
+        </div>
+      </div>
+    </div>
+
+   
+    <div class="card">
+      <div class="img-box">
+        <img src="Jeju Island, South Korea.jpg" alt="Jeju Island">
+      </div>
+      <div class="content">
+        <h3>🏝️ Jeju Island</h3>
+        <div class="stars">⭐⭐⭐⭐⭐</div>
+        <p>
+          "Absolutely stunning! Don’t miss the sunrise at Seongsan Peak.
+          <span class="more"> Jeju has beautiful beaches, waterfalls, and fresh seafood. A paradise for nature lovers!</span>
+        </p>
+        <button class="read-btn">Read More</button>
+        <div class="reviewer">
+          <img src="https://i.pravatar.cc/30?img=3" alt="Reviewer">
+          <span>Sophia · USA</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  
+  
+
+  <div class="grid">
+  
+    <div class="card">
+      <div class="img-box">
+        <img src="Changdeokgong Palace.jpg" alt="seoul children's grand park">
+      </div>
+      <div class="content">
+        <h3>🏯 Changdeokgong Palace</h3>
+        <div class="stars">⭐⭐⭐⭐⭐</div>
+        <p>
+          
+          <span class="more"> The garden is breathtaking ."</span>
+        </p>
+        <button class="read-btn">Read More</button>
+        <div class="reviewer">
+          <img src="https://i.pravatar.cc/30?img=1" alt="Reviewer">
+          <span>lance · Philippines</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="img-box">
+        <img src="Gwangmyeong Cave, Gyeonggi, South korea.jpg" alt="Gwangmyeong Cave, Gyeonggi, South korea">
+      </div>
+      <div class="content">
+        <h3>🗼 Gwangmyeong Cave, Gyeonggi, South korea</h3>
+        <div class="stars">⭐⭐⭐⭐</div>
+        <p>
+          "Beautiful panoramic view when Perfect at night!
+          <span class="more"> verry interesting.</span>
+        </p>
+        <button class="read-btn"></button>
+        <div class="reviewer">
+          <img src="https://i.pravatar.cc/30?img=2" alt="Reviewer">
+          <span>Kent · Japan</span>
+        </div>
+      </div>
+    </div>
+
+   
+    <div class="card">
+      <div class="img-box">
+        <img src="📍Seoul - Korea.jpg" alt="📍Seoul - Korea">
+      </div>
+      <div class="content">
+        <h3>🏝️ 📍Seoul - Korea</h3>
+        <div class="stars">⭐⭐⭐⭐⭐</div>
+        <p>
+          "have a beautiful light in the evening
+          <span class="more"> seoul citys!</span>
+        </p>
+        <button class="read-btn">Read More</button>
+        <div class="reviewer">
+          <img src="https://i.pravatar.cc/30?img=3" alt="Reviewer">
+          <span>sandra park · USA</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+
+
+  <div class="grid">
+  
+    <div class="card">
+      <div class="img-box">
+        <img src="Seoul Grand park.jpg" alt="Seoul Grand park">
+      </div>
+      <div class="content">
+        <h3>🏯 Seoul Grand park</h3>
+        <div class="stars">⭐⭐⭐⭐⭐</div>
+        <p>
+          
+          <span class="more"> 
+
+Georgia M, London (Oct 2018)
+
+“I love visiting zoos … However, I recommend not visiting this zoo. I travelled 1.5 hours to get here, and I feel like my time … was wasted. … Many animals looked sad and hungry…”."</span>
+        </p>
+        <button class="read-btn">Read More</button>
+        <div class="reviewer">
+          <img src="https://i.pravatar.cc/30?img=1" alt="Reviewer">
+          <span>Georgia M, London (Oct 2018)</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="img-box">
+        <img src="image10.jpg" alt="N Seoul Tower">
+      </div>
+      <div class="content">
+        <h3>🗼 N Seoul Tower</h3>
+        <div class="stars">⭐⭐⭐⭐</div>
+        <p>
+          "Beautiful panoramic view of the city. Perfect at night!
+          <span class="more"> The cable car ride going up is fun, and the love locks wall is so romantic.</span>
+        </p>
+        <button class="read-btn">Read More</button>
+        <div class="reviewer">
+          <img src="https://i.pravatar.cc/30?img=2" alt="Reviewer">
+          <span>Kenji · Japan</span>
+        </div>
+      </div>
+    </div>
+
+   
+    <div class="card">
+      <div class="img-box">
+        <img src="Jeju Island, South Korea.jpg" alt="Jeju Island">
+      </div>
+      <div class="content">
+        <h3>🏝️ Jeju Island</h3>
+        <div class="stars">⭐⭐⭐⭐⭐</div>
+        <p>
+          "Absolutely stunning! Don’t miss the sunrise at Seongsan Peak.
+          <span class="more"> Jeju has beautiful beaches, waterfalls, and fresh seafood. A paradise for nature lovers!</span>
+        </p>
+        <button class="read-btn">Read More</button>
+        <div class="reviewer">
+          <img src="https://i.pravatar.cc/30?img=3" alt="Reviewer">
+          <span>Sophia · USA</span>
+        </div>
+      </div>
+    </div>
+  </div>
+   
+  <div class="grid">
+  
+    <div class="card">
+      <div class="img-box">
+        <img src="image1.jpg" alt="Gyeongbokgung Palace">
+      </div>
+      <div class="content">
+        <h3>🏯 Gyeongbokgung Palace</h3>
+        <div class="stars">⭐⭐⭐⭐⭐</div>
+        <p>
+          "A must-see in Seoul! Very rich in history and culture.
+          <span class="more"> The palace grounds are huge and the changing of the guards is a must-watch. Perfect spot for photos in traditional hanbok attire."</span>
+        </p>
+        <button class="read-btn">Read More</button>
+        <div class="reviewer">
+          <img src="https://i.pravatar.cc/30?img=1" alt="Reviewer">
+          <span>Maria · Philippines</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="img-box">
+        <img src="image10.jpg" alt="N Seoul Tower">
+      </div>
+      <div class="content">
+        <h3>🗼 N Seoul Tower</h3>
+        <div class="stars">⭐⭐⭐⭐</div>
+        <p>
+          "Beautiful panoramic view of the city. Perfect at night!
+          <span class="more"> The cable car ride going up is fun, and the love locks wall is so romantic.</span>
+        </p>
+        <button class="read-btn">Read More</button>
+        <div class="reviewer">
+          <img src="https://i.pravatar.cc/30?img=2" alt="Reviewer">
+          <span>Kenji · Japan</span>
+        </div>
+      </div>
+    </div>
+
+   
+    <div class="card">
+      <div class="img-box">
+        <img src="Jeju Island, South Korea.jpg" alt="Jeju Island">
+      </div>
+      <div class="content">
+        <h3>🏝️ Jeju Island</h3>
+        <div class="stars">⭐⭐⭐⭐⭐</div>
+        <p>
+          "Absolutely stunning! Don’t miss the sunrise at Seongsan Peak.
+          <span class="more"> Jeju has beautiful beaches, waterfalls, and fresh seafood. A paradise for nature lovers!</span>
+        </p>
+        <button class="read-btn">Read More</button>
+        <div class="reviewer">
+          <img src="https://i.pravatar.cc/30?img=3" alt="Reviewer">
+          <span>Sophia · USA</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <script>
+    const buttons = document.querySelectorAll('.read-btn');
+    buttons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const moreText = btn.previousElementSibling.querySelector('.more');
+        if (moreText.style.display === "none" || moreText.style.display === "") {
+          moreText.style.display = "inline";
+          btn.textContent = "Read Less";
+        } else {
+          moreText.style.display = "none";
+          btn.textContent = "Read More";
+        }
+      });
+    });
+  </script>
+
+			<footer class="footer">
+  		<div class="footer-container">
+    		<p> for project purposes only.</p>
+    			<div class="social-icons">
+      				<a href="https://www.facebook.com/aibe.lincallo" target="_blank"><i class="fab fa-facebook-f"></i></a>
+      				<a href="https://www.instagram.com/ivylincallo?igsh=MTZOZnNpN3p2cXF2ag==" target="_blank"><i class="fab fa-instagram"></i></a>
+ 				<a href="https://www.tiktok.com/@ivylincallo?_t=ZS-8yfKCcdwM7e&_r=1" target="_blank"><i class="fa-brands fa-tiktok"></i></a>
+    			</div>
+ 		</div>
+	</footer>			
+</body>
+</html>

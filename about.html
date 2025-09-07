@@ -1,0 +1,246 @@
+
+<title>Tourist Spots In South Korea</title>
+         <link rel="stylesheet" type="text/css"href="attractions.css">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+  <style>
+   *{
+	margin: 0;
+	padding: 2px;
+	box-sizing: border-box;
+}
+body{
+	background: url(bg3.png);
+	background-size: cover;
+	background-attachment: center;
+	background-position: center;
+	height: 10px;
+	background-repeat: no repeat;
+}
+
+	
+
+.navbar{
+	display: flex;
+	align-items: center;
+	justify-content: absolute;
+	height: 80px;
+	width: 100%;
+	position: sticky;
+	top: 0;
+	background: transparent;
+	box-shadow: 0 5px 15px;
+	backdrop-filter: blur 15px;
+	z-index: 999;
+}
+.navbar-container{
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	width: 100%
+	padding: 0 2rem;
+	max-width: 1600px;
+}
+.navbar-logo{
+	font-size: 3rem;
+	font-weight: 600;
+	color: #ff0066;
+	text-decoration: none;
+	cursor: pointer;
+	position: left;
+}
+.navbar-container .navbar-menu{
+	display: flex;
+	text-align: center;
+	gap: 1.5rem;
+	list-style: none;
+}
+.navbar-container .navbar-menu li a{
+	text-decoration: none;
+	color: black;
+	font-size: 1.3rem;
+	font-weight: 500;
+	padding: 3px 20px;
+	border-radius: 20px;
+	border: 2px solid transparent;
+	transition: all o.7s ease;
+	white-space: nowrap;
+}
+.navbar-container .navbar-menu li a:hover{
+	color: #162530;
+	background: light green;
+	border: 2px solid #ff99cc;
+}
+    .about-section {
+      text-align: center;
+      padding: 50px 20px;
+    }
+
+    .about-section h1 {
+      font-size: 36px;
+      margin-bottom: 20px;
+      opacity: 0;
+      transform: translateY(-30px);
+      animation: fadeInUp 1s forwards;
+    }
+
+    .about-section p {
+      font-size: 16px;
+      line-height: 1.6;
+      max-width: 700px;
+      margin: 0 auto 40px;
+      opacity: 0;
+      transform: translateY(30px);
+      animation: fadeInUp 1s forwards;
+      animation-delay: 0.5s;
+    }
+
+    .about-images {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .about-images img {
+      width: 300px;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.5);
+      opacity: 0;
+      transform: scale(0.8);
+      cursor: pointer;
+    }
+    
+
+    .show {
+      animation: bounceIn 1s forwards;
+      opacity: 1 !important;
+    }
+
+    .show:nth-child(1) {
+      animation-delay: 0.2s;
+    }
+    .show:nth-child(2) {
+      animation-delay: 0.5s;
+    }
+    .show:nth-child(3) {
+      animation-delay: 0.8s;
+    }
+    
+.footer{
+  	background-color: #ffccff;
+  	color: black;
+  	padding: 3px 15px;
+  	text-align: center;
+	Margin-top: 28px;
+}
+    
+  
+.footer-container{
+  	display: flex;
+  	flex-direction: column;
+  	align-items: center;
+  	gap: 7px;
+	padding: 5px;
+}
+  
+
+    .about-images img:hover {
+      transform: scale(1.1) rotate(2deg);
+      box-shadow: 0 0 20px rgba(255, 255, 255, 0.7), 
+                  0 0 40px rgba(0, 200, 255, 0.6), 
+                  0 0 60px rgba(0, 200, 255, 0.5);
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+
+    @keyframes fadeInUp {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+
+    @keyframes bounceIn {
+      0% {
+        opacity: 0;
+        transform: scale(0.5) translateY(200px);
+      }
+      60% {
+        opacity: 1;
+        transform: scale(1.05) translateY(-20px);
+      }
+      80% {
+        transform: scale(0.95) translateY(10px);
+      }
+      100% {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+      }
+    }
+    </style>
+<nav class="navbar">
+		<div class="navbar-container">
+			<a href="Ives.html" class="navbar-logo"></a>
+			<ul class="navbar-menu">
+				<li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        	<li><a href="attractions.html" class="active-link">Attractions</a></li>
+				<li><a href="gallery.html">Gallery</a></li>
+				<li><a href="reviews.html">Reviews</a></li>
+				<li><a href="contact.html">Contact Us</a></li>
+			</ul>
+		</div>
+	</nav>
+
+
+  <section class="about-section">
+    <h1>About us</h1>
+    <p>
+      Welcome to <b>TORIEST SPOTS IN SOUTH KOREA</b>It is a country of history, culture,and beauty.From palaces and temples to modern attraction and natural landscapes, every tourist offers unique experiences that make each visit momorable.
+    </p>
+
+    <div class="about-images">
+      <img src="image1.jpg" alt="Team working">
+      <img src="namsam.jpg" alt="Interior design team">
+      <img src="jeju.jpg" alt="Creative discussion">
+    </div>
+  </section>
+
+  <script>
+    
+    const images = document.querySelectorAll(".about-images img");
+
+    function checkScroll() {
+      const triggerBottom = window.innerHeight * 0.85;
+
+      images.forEach(img => {
+        const boxTop = img.getBoundingClientRect().top;
+
+        if (boxTop < triggerBottom) {
+          img.classList.add("show");
+        }
+      });
+    }
+
+    window.addEventListener("scroll", checkScroll);
+    checkScroll(); 
+  </script>
+
+
+
+			<footer class="footer">
+  		<div class="footer-container">
+    		<p> for project purposes only.</p>
+    			<div class="social-icons">
+      				<a href="https://www.facebook.com/aibe.lincallo" target="_blank"><i class="fab fa-facebook-f"></i></a>
+      				<a href="https://www.instagram.com/ivylincallo?igsh=MTZOZnNpN3p2cXF2ag==" target="_blank"><i class="fab fa-instagram"></i></a>
+ 				<a href="https://www.tiktok.com/@ivylincallo?_t=ZS-8yfKCcdwM7e&_r=1" target="_blank"><i class="fa-brands fa-tiktok"></i></a>
+    			</div>
+ 		</div>
+	</footer>			
+</body>
+</html>
+		

@@ -1,0 +1,101 @@
+*{
+	margin: 0;
+	padding: 2px;
+	box-sizing: border-box;
+}
+body{
+	background: url(bg3.png);
+	background-size: cover;
+	background-attachment: center;
+	background-position: center;
+	height: 10px;	
+}
+.navbar{
+	display: flex;
+	align-items: center;
+	justify-content: absolute;
+	height: 80px;
+	width: 100%;
+	position: sticky;
+	top: 0;
+	background: transparent;
+	box-shadow: 0 5px 15px;
+	backdrop-filter: blur 15px;
+	z-index: 999;
+}
+.navbar-container{
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	width: 100%
+	padding: 0 2rem;
+	max-width: 1600px;
+}
+.navbar-logo{
+	font-size: 3rem;
+	font-weight: 600;
+	color: #ff0066;
+	text-decoration: none;
+	cursor: pointer;
+	position: left;
+}
+.navbar-container .navbar-menu{
+	display: flex;
+	text-align: center;
+	gap: 1.5rem;
+	list-style: none;
+}
+.navbar-container .navbar-menu li a{
+	text-decoration: none;
+	color: black;
+	font-size: 1.3rem;
+	font-weight: 500;
+	padding: 3px 20px;
+	border-radius: 20px;
+	border: 2px solid transparent;
+	transition: all o.7s ease;
+	white-space: nowrap;
+}
+.navbar-container .navbar-menu li a:hover{
+	color: #162530;
+	background: light green;
+	border: 2px solid #ff99cc;
+	
+}
+.nav-image3{
+	height: 585px;
+	width: 1260px;
+	position: fixed;
+	
+}
+button a{
+	font-size: 20px;
+	color: #ff0066;
+	outline: none;
+	border box: 10px;
+	background: transparent;
+	cursor: pointer;
+}
+.footer{
+  	background-color: #ffccff;
+  	color: black;
+  	padding: 3px 15px;
+  	text-align: center;
+	Margin-top: 518px;
+}
+
+.footer-container{
+  	display: flex;
+  	flex-direction: column;
+  	align-items: center;
+  	gap: 7px;
+	padding: 5px;
+}
+.social-icons{
+ 	display: flex;
+  	gap: 20px;
+}
+.social-icons a{
+  	color: black;
+  	font-size: 14px;
+}
